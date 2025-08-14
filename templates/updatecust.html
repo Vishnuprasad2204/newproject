@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>updatecust</title>
+</head>
+<body>
+    <form method="POST">
+    {% csrf_token %}
+    <input type="text" name="First_name" value="{{ cust.First_name }}">
+    <input type="text" name="Last_name" value="{{ cust.Last_name }}">
+    <input type="text" name="phone" value="{{ cust.phone }}">
+    <input type="text" name="email" value="{{ cust.email }}">
+    <input type="text" name="place" value="{{ cust.place }}">
+    <input type="submit" value="submit">
+    </form>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+
+<body>
+    <div class="harry">
+        <img src="{% static 'images/harry.jpeg' %}" alt="harry" class="harry_img">
+        <h1 class="harry_h1">Harry Potter and the Sorcerer's Stone</h1>
+        <p>Harry Potter is a series of seven fantasy novels written by British author J. K. Rowling. The novels
+            chronicle the lives of a young wizard, Harry Potter, and his friends, Ron Weasley and Hermione Granger, all
+            of whom are students at Hogwarts School of Witchcraft and Wizardry. The main story arc concerns Harry's
+            conflict with Lord Voldemort, a dark wizard who intends to become immortal, overthrow the wizard governing
+            body known as the Ministry of Magic, and subjugate all wizards and Muggles (non-magical people).</p>
+    </div>
+    <div class="data">
+        <form action="">
+            First Name:<input type="text" placeholder="Enter Your First Name" id="f_name" name="f_name"
+                autocomplete="off"><br><br>
+            Last Name:<input type="text" placeholder="Enter Your Last Name" id="l_name" name="l_name"
+                autocomplete="off"><br><br>
+            Mobile Number:<input type="tel" placeholder="Enter Your Mobile Number" id="mobile" name="mobile"
+                autocomplete="off"><br><br>
+            Email:<input type="email" placeholder="Enter Your Email" id="email" name="email" autocomplete="off"><br><br>
+            Address:<input type="textarea" placeholder="Enter Your Address" id="Address" name="Address"
+                autocomplete="off"><br><br>
+            <a href="/books" class="link">View For More Books</a>
+        </form>
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>student data</title>
+</head>
+<body>
+    <h1>Student Details 2025</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>S_ID</th>
+                <th>First_Name</th>
+                <th>Last_Name</th>
+                <th>Mobile</th>
+                <th>Email</th>
+                <th>Dob</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                {% for s in studetails %}
+                <td>{{ s.id }}</td>
+                <td>{{ s.f_name }}</td>
+                <td>{{ s.l_name }}</td>
+                <td>{{ s.mobile }}</td>
+                <td>{{ s.email }}</td>
+                <td>{{ s.dob }}</td>
+                {% endfor %}
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>

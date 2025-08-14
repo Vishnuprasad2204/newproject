@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>customer</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'style1.css' %}">
+</head>
+<body>
+    <h1>Customer data</h1>
+    <table>
+        <tr>
+            <th>ID</th>
+            <th>First_name</th>
+            <th>Last_name</th>
+            <th>Phone</th>
+            <th>Email</th>
+            <th>Place</th>
+            <th></th>
+            <th></th>
+        </tr>
+        <tr>
+            {% for c in cst %}
+            <td>{{c.id}}</td>
+            <td>{{c.First_name}}</td>
+            <td>{{c.Last_name}}</td>
+            <td>{{c.phone}}</td>
+            <td>{{c.email}}</td>
+            <td>{{c.place}}</td>
+            <td><a href="/updatecust/{{c.id}}">UPDATE</a></td>
+            <td><a href="/deletecust/{{c.id}}">DELETE</a></td>
+            
+        </tr>
+                    {% endfor %}
+
+        <tr>
+            <td colspan="8" style="text-align: center;">
+                <a href="/addcust" class="add">ADD NEW</a>
+            </td>
+        </tr>
+
+    </table>
+</body>
+</html>
